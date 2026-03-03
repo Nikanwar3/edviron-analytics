@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edviron Analytics — Interactive Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    <style>
+        body {
+            background-color: #f8fafc;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+
+        .metric-title {
+            font-size: 0.875rem;
+            color: #64748b;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .metric-value {
+            font-size: 1.875rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-top: 5px;
+        }
+
+        .positive {
+            color: #10b981;
+        }
+
+        .negative {
+            color: #ef4444;
+        }
+    </style>
+</head>
+
+<body class="p-6">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex justify-between items-center mb-6">
+            <h1 class="text-3xl font-bold text-slate-800">Edviron Executive Dashboard</h1>
+            <div class="flex gap-4">
+                <button
+                    class="px-4 py-2 bg-slate-800 text-white rounded-md text-sm font-medium hover:bg-slate-700 transition"
+                    onclick="loadData()">Refresh Data</button>
+            </div>
+        </div>
+
+        <!-- Top Metrics KPIs -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+            <div class="card border-l-4 border-slate-800">
+                <div class="metric-title">Total GMV (Success)</div>
+                <div class="metric-value font-mono" id="kpi-gmv">₹0</div>
+            </div>
+            <div class="card border-l-4 border-emerald-500">
+                <div class="metric-title">Edviron Gross Revenue</div>
+                <div class="metric-value font-mono text-emerald-600" id="kpi-gross-rev">₹0</div>
+            </div>
+            <div class="card border-l-4 border-blue-500">
+                <div class="metric-title">ERP Revenue</div>
+                <div class="metric-value font-mono text-blue-600" id="kpi-erp-rev">₹0</div>
+            </div>
+            <div class="card border-l-4 border-pink-500">
+                <div class="metric-title">Edviron Net Revenue</div>
+                <div class="metric-value font-mono text-pink-600" id="kpi-net-rev">₹0</div>
+            </div>
+
+            <div class="card border-l-4 border-amber-500">
+                <div class="metric-title">Success Rate</div>
+                <div class="metric-value font-mono text-amber-600" id="kpi-success-rate">0%</div>
+            </div>
+            <div class="card border-l-4 border-slate-600">
+                <div class="metric-title">Total Transactions (Success)</div>
+                <div class="metric-value font-mono" id="kpi-txns">0</div>
+            </div>
+            <div class="card border-l-4 border-red-500">
+                <div class="metric-title">Pending Exposure GMV</div>
+                <div class="metric-value font-mono text-red-600" id="kpi-pending">₹0</div>
+            </div>
+            <div class="card border-l-4 border-indigo-500">
+                <div class="metric-title">Unique Students</div>
+                <div class="metric-value font-mono text-indigo-600" id="kpi-users">0</div>
+            </div>
+        </div>
+
+        <!-- Filters (Simulated UI) -->
+        <div class="card mb-6">
+            <h3 class="text-sm font-semibold text-slate-700 mb-3">Dashboard Controls (Demo)</h3>
+            <div class="flex flex-wrap gap-4">
+                <select
+                    class="border border-slate-300 rounded-md px-3 py-2 text-sm max-w-xs focus:outline-none focus:ring-2 focus:ring-slate-500">
+                    <option>All ERP Partners</option>
+                    <option>SchoolPad</option>
+                    <option>EduConnect</option>
+                    <option>CampusEdge</option>
+                </select>
+                <select
+                    class="border border-slate-300 rounded-md px-3 py-2 text-sm max-w-xs focus:outline-none focus:ring-2 focus:ring-slate-500">
+                    <option>All Gateways</option>
+                    <option>Razorpay</option>
+                    <option>Paytm</option>
+                </select>
+                <select
+                    class="border border-slate-300 rounded-md px-3 py-2 text-sm max-w-xs focus:outline-none focus:ring-2 focus:ring-slate-500">
+                    <option>All Payment Methods</option>
+                    <option>UPI</option>
+                    <option>Credit Card</option>
+                </select>
+                <input type="date"
+                    class="border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-500">
+            </div>
+            <p class="text-xs text-slate-500 mt-2">*Note: This dashboard consumes the JSON output from the data
+                pipeline. Filters are fully hookable in a React/Vue implementation.</p>
+        </div>
+
+        <!-- Charts -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+            <div class="card">
+                <h3 class="text-lg font-bold text-slate-800 mb-4">Daily Revenue Trend</h3>
+                <div id="chartTrend" style="height: 350px;"></div>
+            </div>
+            <div class="card">
+                <h3 class="text-lg font-bold text-slate-800 mb-4">Revenue Split (Edviron vs ERP)</h3>
+                <div id="chartSplit" style="height: 350px;"></div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="card">
+                <h3 class="text-lg font-bold text-slate-800 mb-4">Payment Method Mix</h3>
+                <div id="chartMethod" style="height: 350px;"></div>
+            </div>
+            <div class="card">
+                <h3 class="text-lg font-bold text-slate-800 mb-4">Gateway Performance</h3>
+                <div id="chartGateway" style="height: 350px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const formatINR = (num) => new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 }).format(num);
+
+        async function loadData() {
+            try {
+                // Read local JSON file generated by pipeline
+                const response = await fetch('../output/dashboard_data.json');
+                if (!response.ok) throw new Error('Data not found');
+                const data = await response.json();
+
+                // 1. Update KPIs
+                document.getElementById('kpi-gmv').innerText = '₹' + formatINR(data.summary.success_gmv);
+                document.getElementById('kpi-gross-rev').innerText = '₹' + formatINR(data.summary.edviron_gross_revenue);
+                document.getElementById('kpi-erp-rev').innerText = '₹' + formatINR(data.summary.erp_revenue);
+                document.getElementById('kpi-net-rev').innerText = '₹' + formatINR(data.summary.edviron_net_revenue);
+
+                document.getElementById('kpi-success-rate').innerText = data.summary.success_rate + '%';
+                document.getElementById('kpi-txns').innerText = formatINR(data.summary.success_transactions);
+                document.getElementById('kpi-pending').innerText = '₹' + formatINR(data.summary.pending_exposure);
+                document.getElementById('kpi-users').innerText = formatINR(data.summary.unique_students);
+
+                // 2. Chart: Trend
+                const dates = data.daily.map(d => d.date);
+                Plotly.newPlot('chartTrend', [
+                    { x: dates, y: data.daily.map(d => d.edviron_revenue), name: 'Edviron Net', type: 'scatter', marker: { color: '#ec4899' } },
+                    { x: dates, y: data.daily.map(d => d.erp_revenue), name: 'ERP Revenue', type: 'scatter', marker: { color: '#3b82f6' } }
+                ], { margin: { t: 10, l: 50, r: 10, b: 30 }, showlegend: true, legend: { orientation: 'h', y: -0.2 } }, { responsive: true });
+
+                // 3. Chart: Split by Month
+                const months = data.monthly.map(m => m.month);
+                Plotly.newPlot('chartSplit', [
+                    { x: months, y: data.monthly.map(m => m.edviron_revenue), name: 'Edviron Net', type: 'bar', marker: { color: '#ec4899' } },
+                    { x: months, y: data.monthly.map(m => m.erp_revenue), name: 'ERP Revenue', type: 'bar', marker: { color: '#3b82f6' } }
+                ], { barmode: 'stack', margin: { t: 10, l: 50, r: 10, b: 30 }, showlegend: true, legend: { orientation: 'h', y: -0.2 } }, { responsive: true });
+
+                // 4. Chart: Payment Method Mix
+                const pmNames = data.payment_methods.map(p => p.name);
+                const pmVals = data.payment_methods.map(p => p.gmv);
+                Plotly.newPlot('chartMethod', [{
+                    labels: pmNames, values: pmVals, type: 'pie', hole: 0.4,
+                    marker: { colors: ['#3b82f6', '#10b981', '#f59e0b', '#8b5cf6', '#ec4899'] }
+                }], { margin: { t: 10, l: 10, r: 10, b: 10 } }, { responsive: true });
+
+                // 5. Chart: Gateway
+                const gwNames = data.gateways.map(g => g.name);
+                Plotly.newPlot('chartGateway', [
+                    { x: gwNames, y: data.gateways.map(g => g.success), name: 'Success', type: 'bar', marker: { color: '#10b981' } },
+                    { x: gwNames, y: data.gateways.map(g => g.failed + g.pending), name: 'Failed/Pending', type: 'bar', marker: { color: '#ef4444' } }
+                ], { margin: { t: 10, l: 40, r: 10, b: 30 }, showlegend: true, legend: { orientation: 'h', y: -0.2 } }, { responsive: true });
+
+            } catch (error) {
+                console.error('Error loading config:', error);
+                document.getElementById('kpi-gmv').innerText = 'No Data';
+            }
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', loadData);
+    </script>
+</body>
+
+</html>

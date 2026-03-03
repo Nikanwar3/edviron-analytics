@@ -1,0 +1,2025 @@
+{
+  "summary": {
+    "total_transactions": 1972,
+    "success_transactions": 1346,
+    "total_gmv": 68114318.33,
+    "success_gmv": 47304666.92,
+    "erp_revenue": 127577.47,
+    "edviron_net_revenue": 184391.58,
+    "edviron_gross_revenue": 311969.05,
+    "pending_exposure": 9504298.93,
+    "unique_students": 302,
+    "failed_count": 321,
+    "pending_count": 305,
+    "success_rate": 68.3,
+    "avg_transaction": 35144.63,
+    "exceptions_count": 2072,
+    "erp_payable_outstanding": 127577.47,
+    "edviron_retained": 184391.58
+  },
+  "daily": [
+    {
+      "date": "2024-07-01",
+      "transactions": 10,
+      "gmv": 244914.34,
+      "erp_revenue": 1612.3,
+      "edviron_revenue": 265.24,
+      "gross_revenue": 1877.54,
+      "students": 9
+    },
+    {
+      "date": "2024-07-02",
+      "transactions": 7,
+      "gmv": 172520.03,
+      "erp_revenue": 3167.53,
+      "edviron_revenue": 106.07,
+      "gross_revenue": 3273.6,
+      "students": 7
+    },
+    {
+      "date": "2024-07-03",
+      "transactions": 4,
+      "gmv": 154863.7,
+      "erp_revenue": 1664.31,
+      "edviron_revenue": -492.84,
+      "gross_revenue": 1171.47,
+      "students": 4
+    },
+    {
+      "date": "2024-07-04",
+      "transactions": 9,
+      "gmv": 293718.86,
+      "erp_revenue": 933.85,
+      "edviron_revenue": 337.55,
+      "gross_revenue": 1271.4,
+      "students": 9
+    },
+    {
+      "date": "2024-07-05",
+      "transactions": 7,
+      "gmv": 494776.11,
+      "erp_revenue": 2427.84,
+      "edviron_revenue": 1975.52,
+      "gross_revenue": 4403.36,
+      "students": 7
+    },
+    {
+      "date": "2024-07-06",
+      "transactions": 5,
+      "gmv": 298496.39,
+      "erp_revenue": 499.5,
+      "edviron_revenue": 475.67,
+      "gross_revenue": 975.17,
+      "students": 5
+    },
+    {
+      "date": "2024-07-07",
+      "transactions": 7,
+      "gmv": 51698.54,
+      "erp_revenue": 402.44,
+      "edviron_revenue": 236.82,
+      "gross_revenue": 639.26,
+      "students": 7
+    },
+    {
+      "date": "2024-07-08",
+      "transactions": 3,
+      "gmv": 102640.4,
+      "erp_revenue": -921.22,
+      "edviron_revenue": 395.03,
+      "gross_revenue": -526.19,
+      "students": 3
+    },
+    {
+      "date": "2024-07-09",
+      "transactions": 5,
+      "gmv": 143190.71,
+      "erp_revenue": -473.0,
+      "edviron_revenue": 183.81,
+      "gross_revenue": -289.19,
+      "students": 5
+    },
+    {
+      "date": "2024-07-10",
+      "transactions": 9,
+      "gmv": 472352.34,
+      "erp_revenue": 253.66,
+      "edviron_revenue": 2819.93,
+      "gross_revenue": 3073.59,
+      "students": 9
+    },
+    {
+      "date": "2024-07-11",
+      "transactions": 5,
+      "gmv": 220707.39,
+      "erp_revenue": 1178.73,
+      "edviron_revenue": 1686.1,
+      "gross_revenue": 2864.83,
+      "students": 5
+    },
+    {
+      "date": "2024-07-12",
+      "transactions": 10,
+      "gmv": 167929.16,
+      "erp_revenue": 117.87,
+      "edviron_revenue": -339.41,
+      "gross_revenue": -221.54,
+      "students": 9
+    },
+    {
+      "date": "2024-07-13",
+      "transactions": 12,
+      "gmv": 353796.65,
+      "erp_revenue": -725.93,
+      "edviron_revenue": 2124.66,
+      "gross_revenue": 1398.73,
+      "students": 12
+    },
+    {
+      "date": "2024-07-14",
+      "transactions": 6,
+      "gmv": 136731.83,
+      "erp_revenue": 32.72,
+      "edviron_revenue": 141.26,
+      "gross_revenue": 173.98,
+      "students": 6
+    },
+    {
+      "date": "2024-07-15",
+      "transactions": 7,
+      "gmv": 299357.37,
+      "erp_revenue": 1021.44,
+      "edviron_revenue": 1122.91,
+      "gross_revenue": 2144.35,
+      "students": 6
+    },
+    {
+      "date": "2024-07-16",
+      "transactions": 6,
+      "gmv": 34393.42,
+      "erp_revenue": 451.02,
+      "edviron_revenue": 32.2,
+      "gross_revenue": 483.22,
+      "students": 6
+    },
+    {
+      "date": "2024-07-17",
+      "transactions": 10,
+      "gmv": 599629.67,
+      "erp_revenue": -660.28,
+      "edviron_revenue": 1338.83,
+      "gross_revenue": 678.55,
+      "students": 10
+    },
+    {
+      "date": "2024-07-18",
+      "transactions": 11,
+      "gmv": 563985.08,
+      "erp_revenue": 2775.74,
+      "edviron_revenue": 2833.31,
+      "gross_revenue": 5609.05,
+      "students": 11
+    },
+    {
+      "date": "2024-07-19",
+      "transactions": 7,
+      "gmv": 339233.69,
+      "erp_revenue": 2461.6,
+      "edviron_revenue": 1891.71,
+      "gross_revenue": 4353.31,
+      "students": 7
+    },
+    {
+      "date": "2024-07-20",
+      "transactions": 5,
+      "gmv": 47020.11,
+      "erp_revenue": -204.84,
+      "edviron_revenue": 284.19,
+      "gross_revenue": 79.35,
+      "students": 5
+    },
+    {
+      "date": "2024-07-21",
+      "transactions": 7,
+      "gmv": 44426.35,
+      "erp_revenue": 263.86,
+      "edviron_revenue": 399.94,
+      "gross_revenue": 663.8,
+      "students": 7
+    },
+    {
+      "date": "2024-07-22",
+      "transactions": 11,
+      "gmv": 392764.96,
+      "erp_revenue": 1013.35,
+      "edviron_revenue": 766.2,
+      "gross_revenue": 1779.55,
+      "students": 10
+    },
+    {
+      "date": "2024-07-23",
+      "transactions": 8,
+      "gmv": 47691.74,
+      "erp_revenue": 268.67,
+      "edviron_revenue": 403.34,
+      "gross_revenue": 672.01,
+      "students": 8
+    },
+    {
+      "date": "2024-07-24",
+      "transactions": 5,
+      "gmv": 64837.95,
+      "erp_revenue": -222.83,
+      "edviron_revenue": 449.32,
+      "gross_revenue": 226.49,
+      "students": 5
+    },
+    {
+      "date": "2024-07-25",
+      "transactions": 9,
+      "gmv": 312332.8,
+      "erp_revenue": -1060.11,
+      "edviron_revenue": 1294.08,
+      "gross_revenue": 233.97,
+      "students": 8
+    },
+    {
+      "date": "2024-07-26",
+      "transactions": 7,
+      "gmv": 222522.33,
+      "erp_revenue": 175.73,
+      "edviron_revenue": 612.58,
+      "gross_revenue": 788.31,
+      "students": 7
+    },
+    {
+      "date": "2024-07-27",
+      "transactions": 8,
+      "gmv": 211970.62,
+      "erp_revenue": -1299.47,
+      "edviron_revenue": 204.81,
+      "gross_revenue": -1094.66,
+      "students": 8
+    },
+    {
+      "date": "2024-07-28",
+      "transactions": 5,
+      "gmv": 104131.37,
+      "erp_revenue": 438.78,
+      "edviron_revenue": -121.01,
+      "gross_revenue": 317.77,
+      "students": 5
+    },
+    {
+      "date": "2024-07-29",
+      "transactions": 3,
+      "gmv": 245846.53,
+      "erp_revenue": -1508.46,
+      "edviron_revenue": 1486.32,
+      "gross_revenue": -22.14,
+      "students": 3
+    },
+    {
+      "date": "2024-07-30",
+      "transactions": 4,
+      "gmv": 124927.54,
+      "erp_revenue": 2703.99,
+      "edviron_revenue": -896.96,
+      "gross_revenue": 1807.03,
+      "students": 4
+    },
+    {
+      "date": "2024-07-31",
+      "transactions": 6,
+      "gmv": 409357.37,
+      "erp_revenue": 704.02,
+      "edviron_revenue": 21.16,
+      "gross_revenue": 725.18,
+      "students": 5
+    },
+    {
+      "date": "2024-08-01",
+      "transactions": 8,
+      "gmv": 171867.42,
+      "erp_revenue": -1381.78,
+      "edviron_revenue": 1262.27,
+      "gross_revenue": -119.51,
+      "students": 8
+    },
+    {
+      "date": "2024-08-02",
+      "transactions": 7,
+      "gmv": 535393.81,
+      "erp_revenue": 2536.82,
+      "edviron_revenue": 6619.04,
+      "gross_revenue": 9155.86,
+      "students": 7
+    },
+    {
+      "date": "2024-08-03",
+      "transactions": 9,
+      "gmv": 269837.77,
+      "erp_revenue": 104.67,
+      "edviron_revenue": 1868.66,
+      "gross_revenue": 1973.33,
+      "students": 9
+    },
+    {
+      "date": "2024-08-04",
+      "transactions": 9,
+      "gmv": 112429.64,
+      "erp_revenue": 779.78,
+      "edviron_revenue": 516.2,
+      "gross_revenue": 1295.98,
+      "students": 9
+    },
+    {
+      "date": "2024-08-05",
+      "transactions": 11,
+      "gmv": 366704.09,
+      "erp_revenue": -465.51,
+      "edviron_revenue": 2689.31,
+      "gross_revenue": 2223.8,
+      "students": 11
+    },
+    {
+      "date": "2024-08-06",
+      "transactions": 5,
+      "gmv": 182965.96,
+      "erp_revenue": 2748.57,
+      "edviron_revenue": -119.81,
+      "gross_revenue": 2628.76,
+      "students": 5
+    },
+    {
+      "date": "2024-08-07",
+      "transactions": 3,
+      "gmv": 56723.95,
+      "erp_revenue": 289.86,
+      "edviron_revenue": 432.06,
+      "gross_revenue": 721.92,
+      "students": 3
+    },
+    {
+      "date": "2024-08-08",
+      "transactions": 6,
+      "gmv": 78527.95,
+      "erp_revenue": 309.32,
+      "edviron_revenue": 17.25,
+      "gross_revenue": 326.57,
+      "students": 6
+    },
+    {
+      "date": "2024-08-09",
+      "transactions": 7,
+      "gmv": 157663.77,
+      "erp_revenue": 1286.33,
+      "edviron_revenue": 448.24,
+      "gross_revenue": 1734.57,
+      "students": 7
+    },
+    {
+      "date": "2024-08-10",
+      "transactions": 8,
+      "gmv": 253679.64,
+      "erp_revenue": 2328.75,
+      "edviron_revenue": 2555.63,
+      "gross_revenue": 4884.38,
+      "students": 7
+    },
+    {
+      "date": "2024-08-11",
+      "transactions": 4,
+      "gmv": 212815.41,
+      "erp_revenue": 2386.1,
+      "edviron_revenue": 619.38,
+      "gross_revenue": 3005.48,
+      "students": 4
+    },
+    {
+      "date": "2024-08-12",
+      "transactions": 1,
+      "gmv": 64674.67,
+      "erp_revenue": -410.6,
+      "edviron_revenue": 556.6,
+      "gross_revenue": 146.0,
+      "students": 1
+    },
+    {
+      "date": "2024-08-13",
+      "transactions": 12,
+      "gmv": 385369.65,
+      "erp_revenue": 5950.54,
+      "edviron_revenue": 1078.56,
+      "gross_revenue": 7029.1,
+      "students": 12
+    },
+    {
+      "date": "2024-08-14",
+      "transactions": 14,
+      "gmv": 636249.95,
+      "erp_revenue": -2387.0,
+      "edviron_revenue": 2259.17,
+      "gross_revenue": -127.83,
+      "students": 14
+    },
+    {
+      "date": "2024-08-15",
+      "transactions": 8,
+      "gmv": 251387.99,
+      "erp_revenue": -398.83,
+      "edviron_revenue": -219.75,
+      "gross_revenue": -618.58,
+      "students": 8
+    },
+    {
+      "date": "2024-08-16",
+      "transactions": 3,
+      "gmv": 57784.47,
+      "erp_revenue": 86.54,
+      "edviron_revenue": 989.38,
+      "gross_revenue": 1075.92,
+      "students": 3
+    },
+    {
+      "date": "2024-08-17",
+      "transactions": 11,
+      "gmv": 376325.86,
+      "erp_revenue": -1827.46,
+      "edviron_revenue": 3099.18,
+      "gross_revenue": 1271.72,
+      "students": 11
+    },
+    {
+      "date": "2024-08-18",
+      "transactions": 5,
+      "gmv": 88678.88,
+      "erp_revenue": 252.48,
+      "edviron_revenue": 239.01,
+      "gross_revenue": 491.49,
+      "students": 5
+    },
+    {
+      "date": "2024-08-19",
+      "transactions": 10,
+      "gmv": 420991.38,
+      "erp_revenue": 1839.86,
+      "edviron_revenue": 2976.23,
+      "gross_revenue": 4816.09,
+      "students": 10
+    },
+    {
+      "date": "2024-08-20",
+      "transactions": 5,
+      "gmv": 141734.22,
+      "erp_revenue": -246.87,
+      "edviron_revenue": 92.18,
+      "gross_revenue": -154.69,
+      "students": 5
+    },
+    {
+      "date": "2024-08-21",
+      "transactions": 7,
+      "gmv": 52501.5,
+      "erp_revenue": 53.11,
+      "edviron_revenue": 93.36,
+      "gross_revenue": 146.47,
+      "students": 7
+    },
+    {
+      "date": "2024-08-22",
+      "transactions": 8,
+      "gmv": 213516.61,
+      "erp_revenue": 2143.4,
+      "edviron_revenue": 439.55,
+      "gross_revenue": 2582.95,
+      "students": 7
+    },
+    {
+      "date": "2024-08-23",
+      "transactions": 6,
+      "gmv": 71629.32,
+      "erp_revenue": 1045.14,
+      "edviron_revenue": -460.14,
+      "gross_revenue": 585.0,
+      "students": 6
+    },
+    {
+      "date": "2024-08-24",
+      "transactions": 8,
+      "gmv": 313261.88,
+      "erp_revenue": 3590.95,
+      "edviron_revenue": 474.34,
+      "gross_revenue": 4065.29,
+      "students": 8
+    },
+    {
+      "date": "2024-08-25",
+      "transactions": 9,
+      "gmv": 232295.15,
+      "erp_revenue": 687.75,
+      "edviron_revenue": -375.38,
+      "gross_revenue": 312.37,
+      "students": 9
+    },
+    {
+      "date": "2024-08-26",
+      "transactions": 8,
+      "gmv": 394956.61,
+      "erp_revenue": 505.39,
+      "edviron_revenue": 2927.11,
+      "gross_revenue": 3432.5,
+      "students": 8
+    },
+    {
+      "date": "2024-08-27",
+      "transactions": 14,
+      "gmv": 580428.17,
+      "erp_revenue": 1725.36,
+      "edviron_revenue": 2505.32,
+      "gross_revenue": 4230.68,
+      "students": 14
+    },
+    {
+      "date": "2024-08-28",
+      "transactions": 8,
+      "gmv": 288131.79,
+      "erp_revenue": 3411.51,
+      "edviron_revenue": 1185.41,
+      "gross_revenue": 4596.92,
+      "students": 8
+    },
+    {
+      "date": "2024-08-29",
+      "transactions": 7,
+      "gmv": 190901.45,
+      "erp_revenue": 2647.68,
+      "edviron_revenue": 206.13,
+      "gross_revenue": 2853.81,
+      "students": 7
+    },
+    {
+      "date": "2024-08-30",
+      "transactions": 8,
+      "gmv": 483717.47,
+      "erp_revenue": 2164.32,
+      "edviron_revenue": 550.14,
+      "gross_revenue": 2714.46,
+      "students": 8
+    },
+    {
+      "date": "2024-08-31",
+      "transactions": 10,
+      "gmv": 378740.01,
+      "erp_revenue": 3712.54,
+      "edviron_revenue": -159.68,
+      "gross_revenue": 3552.86,
+      "students": 10
+    },
+    {
+      "date": "2024-09-01",
+      "transactions": 9,
+      "gmv": 89948.94,
+      "erp_revenue": 151.78,
+      "edviron_revenue": 725.37,
+      "gross_revenue": 877.15,
+      "students": 9
+    },
+    {
+      "date": "2024-09-02",
+      "transactions": 3,
+      "gmv": 105234.52,
+      "erp_revenue": 427.83,
+      "edviron_revenue": -282.5,
+      "gross_revenue": 145.33,
+      "students": 3
+    },
+    {
+      "date": "2024-09-03",
+      "transactions": 9,
+      "gmv": 246231.31,
+      "erp_revenue": 600.91,
+      "edviron_revenue": 3626.99,
+      "gross_revenue": 4227.9,
+      "students": 8
+    },
+    {
+      "date": "2024-09-04",
+      "transactions": 9,
+      "gmv": 291429.51,
+      "erp_revenue": 308.63,
+      "edviron_revenue": 533.1,
+      "gross_revenue": 841.73,
+      "students": 9
+    },
+    {
+      "date": "2024-09-05",
+      "transactions": 9,
+      "gmv": 309981.0,
+      "erp_revenue": 1034.53,
+      "edviron_revenue": 1832.2,
+      "gross_revenue": 2866.73,
+      "students": 9
+    },
+    {
+      "date": "2024-09-06",
+      "transactions": 5,
+      "gmv": 211464.96,
+      "erp_revenue": -1662.98,
+      "edviron_revenue": 1966.42,
+      "gross_revenue": 303.44,
+      "students": 5
+    },
+    {
+      "date": "2024-09-07",
+      "transactions": 3,
+      "gmv": 64558.88,
+      "erp_revenue": -695.73,
+      "edviron_revenue": 944.53,
+      "gross_revenue": 248.8,
+      "students": 3
+    },
+    {
+      "date": "2024-09-08",
+      "transactions": 9,
+      "gmv": 226837.38,
+      "erp_revenue": -1319.37,
+      "edviron_revenue": 540.27,
+      "gross_revenue": -779.1,
+      "students": 9
+    },
+    {
+      "date": "2024-09-09",
+      "transactions": 8,
+      "gmv": 233869.92,
+      "erp_revenue": -2029.72,
+      "edviron_revenue": 1695.66,
+      "gross_revenue": -334.06,
+      "students": 8
+    },
+    {
+      "date": "2024-09-10",
+      "transactions": 12,
+      "gmv": 432795.29,
+      "erp_revenue": 55.51,
+      "edviron_revenue": 4112.03,
+      "gross_revenue": 4167.54,
+      "students": 11
+    },
+    {
+      "date": "2024-09-11",
+      "transactions": 10,
+      "gmv": 223112.18,
+      "erp_revenue": -783.39,
+      "edviron_revenue": 1339.76,
+      "gross_revenue": 556.37,
+      "students": 10
+    },
+    {
+      "date": "2024-09-12",
+      "transactions": 6,
+      "gmv": 161983.75,
+      "erp_revenue": -71.04,
+      "edviron_revenue": 1113.54,
+      "gross_revenue": 1042.5,
+      "students": 6
+    },
+    {
+      "date": "2024-09-13",
+      "transactions": 2,
+      "gmv": 4567.65,
+      "erp_revenue": -43.05,
+      "edviron_revenue": 91.29,
+      "gross_revenue": 48.24,
+      "students": 2
+    },
+    {
+      "date": "2024-09-14",
+      "transactions": 8,
+      "gmv": 366091.66,
+      "erp_revenue": -241.96,
+      "edviron_revenue": -1736.45,
+      "gross_revenue": -1978.41,
+      "students": 8
+    },
+    {
+      "date": "2024-09-15",
+      "transactions": 5,
+      "gmv": 324179.72,
+      "erp_revenue": 5.0,
+      "edviron_revenue": -1254.05,
+      "gross_revenue": -1249.05,
+      "students": 5
+    },
+    {
+      "date": "2024-09-16",
+      "transactions": 4,
+      "gmv": 149415.88,
+      "erp_revenue": 2329.36,
+      "edviron_revenue": -378.2,
+      "gross_revenue": 1951.16,
+      "students": 4
+    },
+    {
+      "date": "2024-09-17",
+      "transactions": 11,
+      "gmv": 510573.32,
+      "erp_revenue": -2069.49,
+      "edviron_revenue": 2770.45,
+      "gross_revenue": 700.96,
+      "students": 11
+    },
+    {
+      "date": "2024-09-18",
+      "transactions": 8,
+      "gmv": 114250.29,
+      "erp_revenue": 1141.34,
+      "edviron_revenue": -394.98,
+      "gross_revenue": 746.36,
+      "students": 8
+    },
+    {
+      "date": "2024-09-19",
+      "transactions": 8,
+      "gmv": 407807.01,
+      "erp_revenue": -765.23,
+      "edviron_revenue": 2511.77,
+      "gross_revenue": 1746.54,
+      "students": 8
+    },
+    {
+      "date": "2024-09-20",
+      "transactions": 5,
+      "gmv": 137210.33,
+      "erp_revenue": 1153.21,
+      "edviron_revenue": -275.88,
+      "gross_revenue": 877.33,
+      "students": 5
+    },
+    {
+      "date": "2024-09-21",
+      "transactions": 7,
+      "gmv": 371138.86,
+      "erp_revenue": 1166.44,
+      "edviron_revenue": -1198.13,
+      "gross_revenue": -31.69,
+      "students": 7
+    },
+    {
+      "date": "2024-09-22",
+      "transactions": 5,
+      "gmv": 25822.64,
+      "erp_revenue": 436.99,
+      "edviron_revenue": 17.33,
+      "gross_revenue": 454.32,
+      "students": 5
+    },
+    {
+      "date": "2024-09-23",
+      "transactions": 9,
+      "gmv": 321717.79,
+      "erp_revenue": 1610.81,
+      "edviron_revenue": 2795.33,
+      "gross_revenue": 4406.14,
+      "students": 8
+    },
+    {
+      "date": "2024-09-24",
+      "transactions": 12,
+      "gmv": 388989.11,
+      "erp_revenue": 1644.38,
+      "edviron_revenue": 1035.4,
+      "gross_revenue": 2679.78,
+      "students": 12
+    },
+    {
+      "date": "2024-09-25",
+      "transactions": 8,
+      "gmv": 202137.92,
+      "erp_revenue": -2094.52,
+      "edviron_revenue": 1595.49,
+      "gross_revenue": -499.03,
+      "students": 8
+    },
+    {
+      "date": "2024-09-26",
+      "transactions": 6,
+      "gmv": 105986.72,
+      "erp_revenue": -693.89,
+      "edviron_revenue": 1197.8,
+      "gross_revenue": 503.91,
+      "students": 6
+    },
+    {
+      "date": "2024-09-27",
+      "transactions": 8,
+      "gmv": 475351.92,
+      "erp_revenue": 2995.85,
+      "edviron_revenue": 1401.99,
+      "gross_revenue": 4397.84,
+      "students": 8
+    },
+    {
+      "date": "2024-09-28",
+      "transactions": 6,
+      "gmv": 52470.74,
+      "erp_revenue": 472.19,
+      "edviron_revenue": 516.49,
+      "gross_revenue": 988.68,
+      "students": 6
+    },
+    {
+      "date": "2024-09-29",
+      "transactions": 12,
+      "gmv": 171010.04,
+      "erp_revenue": -328.8,
+      "edviron_revenue": 1378.29,
+      "gross_revenue": 1049.49,
+      "students": 12
+    },
+    {
+      "date": "2024-09-30",
+      "transactions": 7,
+      "gmv": 310466.21,
+      "erp_revenue": 2507.45,
+      "edviron_revenue": 490.41,
+      "gross_revenue": 2997.86,
+      "students": 7
+    },
+    {
+      "date": "2024-10-01",
+      "transactions": 8,
+      "gmv": 305923.46,
+      "erp_revenue": -763.96,
+      "edviron_revenue": 653.67,
+      "gross_revenue": -110.29,
+      "students": 7
+    },
+    {
+      "date": "2024-10-02",
+      "transactions": 7,
+      "gmv": 254093.13,
+      "erp_revenue": -669.62,
+      "edviron_revenue": -474.27,
+      "gross_revenue": -1143.89,
+      "students": 7
+    },
+    {
+      "date": "2024-10-03",
+      "transactions": 4,
+      "gmv": 184519.84,
+      "erp_revenue": -2173.27,
+      "edviron_revenue": 2129.49,
+      "gross_revenue": -43.78,
+      "students": 4
+    },
+    {
+      "date": "2024-10-04",
+      "transactions": 10,
+      "gmv": 299892.43,
+      "erp_revenue": 1636.18,
+      "edviron_revenue": 1426.3,
+      "gross_revenue": 3062.48,
+      "students": 10
+    },
+    {
+      "date": "2024-10-05",
+      "transactions": 11,
+      "gmv": 484044.69,
+      "erp_revenue": 6013.29,
+      "edviron_revenue": -54.73,
+      "gross_revenue": 5958.56,
+      "students": 10
+    },
+    {
+      "date": "2024-10-06",
+      "transactions": 6,
+      "gmv": 755868.93,
+      "erp_revenue": 2887.76,
+      "edviron_revenue": 254.11,
+      "gross_revenue": 3141.87,
+      "students": 6
+    },
+    {
+      "date": "2024-10-07",
+      "transactions": 7,
+      "gmv": 233423.8,
+      "erp_revenue": 2271.95,
+      "edviron_revenue": 1101.42,
+      "gross_revenue": 3373.37,
+      "students": 7
+    },
+    {
+      "date": "2024-10-08",
+      "transactions": 6,
+      "gmv": 105318.64,
+      "erp_revenue": 499.21,
+      "edviron_revenue": 444.51,
+      "gross_revenue": 943.72,
+      "students": 6
+    },
+    {
+      "date": "2024-10-09",
+      "transactions": 9,
+      "gmv": 336001.12,
+      "erp_revenue": 6040.94,
+      "edviron_revenue": -1245.0,
+      "gross_revenue": 4795.94,
+      "students": 9
+    },
+    {
+      "date": "2024-10-10",
+      "transactions": 13,
+      "gmv": 234124.15,
+      "erp_revenue": 1568.56,
+      "edviron_revenue": 1716.48,
+      "gross_revenue": 3285.04,
+      "students": 13
+    },
+    {
+      "date": "2024-10-11",
+      "transactions": 8,
+      "gmv": 201093.44,
+      "erp_revenue": -1853.2,
+      "edviron_revenue": 2224.06,
+      "gross_revenue": 370.86,
+      "students": 7
+    },
+    {
+      "date": "2024-10-12",
+      "transactions": 3,
+      "gmv": 94665.43,
+      "erp_revenue": 483.94,
+      "edviron_revenue": 252.04,
+      "gross_revenue": 735.98,
+      "students": 3
+    },
+    {
+      "date": "2024-10-13",
+      "transactions": 5,
+      "gmv": 225695.8,
+      "erp_revenue": 240.21,
+      "edviron_revenue": 1813.73,
+      "gross_revenue": 2053.94,
+      "students": 5
+    },
+    {
+      "date": "2024-10-14",
+      "transactions": 5,
+      "gmv": 57663.87,
+      "erp_revenue": -37.12,
+      "edviron_revenue": 238.19,
+      "gross_revenue": 201.07,
+      "students": 5
+    },
+    {
+      "date": "2024-10-15",
+      "transactions": 4,
+      "gmv": 201151.92,
+      "erp_revenue": -1827.32,
+      "edviron_revenue": 1502.02,
+      "gross_revenue": -325.3,
+      "students": 4
+    },
+    {
+      "date": "2024-10-16",
+      "transactions": 12,
+      "gmv": 419459.17,
+      "erp_revenue": 2778.85,
+      "edviron_revenue": 1201.53,
+      "gross_revenue": 3980.38,
+      "students": 12
+    },
+    {
+      "date": "2024-10-17",
+      "transactions": 8,
+      "gmv": 353673.6,
+      "erp_revenue": 1127.42,
+      "edviron_revenue": 1945.93,
+      "gross_revenue": 3073.35,
+      "students": 8
+    },
+    {
+      "date": "2024-10-18",
+      "transactions": 14,
+      "gmv": 428435.92,
+      "erp_revenue": 1447.49,
+      "edviron_revenue": 3647.34,
+      "gross_revenue": 5094.83,
+      "students": 14
+    },
+    {
+      "date": "2024-10-19",
+      "transactions": 7,
+      "gmv": 305773.81,
+      "erp_revenue": -4650.69,
+      "edviron_revenue": 2987.13,
+      "gross_revenue": -1663.56,
+      "students": 7
+    },
+    {
+      "date": "2024-10-20",
+      "transactions": 7,
+      "gmv": 392795.91,
+      "erp_revenue": 665.94,
+      "edviron_revenue": 3491.85,
+      "gross_revenue": 4157.79,
+      "students": 6
+    },
+    {
+      "date": "2024-10-21",
+      "transactions": 13,
+      "gmv": 503662.44,
+      "erp_revenue": -262.67,
+      "edviron_revenue": 1698.06,
+      "gross_revenue": 1435.39,
+      "students": 13
+    },
+    {
+      "date": "2024-10-22",
+      "transactions": 6,
+      "gmv": 244378.62,
+      "erp_revenue": 885.57,
+      "edviron_revenue": -374.17,
+      "gross_revenue": 511.4,
+      "students": 6
+    },
+    {
+      "date": "2024-10-23",
+      "transactions": 7,
+      "gmv": 237169.63,
+      "erp_revenue": -152.98,
+      "edviron_revenue": -247.69,
+      "gross_revenue": -400.67,
+      "students": 7
+    },
+    {
+      "date": "2024-10-24",
+      "transactions": 5,
+      "gmv": 356618.14,
+      "erp_revenue": 5758.02,
+      "edviron_revenue": 193.3,
+      "gross_revenue": 5951.32,
+      "students": 5
+    },
+    {
+      "date": "2024-10-25",
+      "transactions": 8,
+      "gmv": 167634.63,
+      "erp_revenue": 31.73,
+      "edviron_revenue": 895.57,
+      "gross_revenue": 927.3,
+      "students": 8
+    },
+    {
+      "date": "2024-10-26",
+      "transactions": 5,
+      "gmv": 111532.27,
+      "erp_revenue": 750.27,
+      "edviron_revenue": 631.69,
+      "gross_revenue": 1381.96,
+      "students": 5
+    },
+    {
+      "date": "2024-10-27",
+      "transactions": 4,
+      "gmv": 65023.43,
+      "erp_revenue": 68.88,
+      "edviron_revenue": 743.35,
+      "gross_revenue": 812.23,
+      "students": 4
+    },
+    {
+      "date": "2024-10-28",
+      "transactions": 7,
+      "gmv": 289688.3,
+      "erp_revenue": 4216.59,
+      "edviron_revenue": -677.16,
+      "gross_revenue": 3539.43,
+      "students": 7
+    },
+    {
+      "date": "2024-10-29",
+      "transactions": 8,
+      "gmv": 522117.32,
+      "erp_revenue": -1177.87,
+      "edviron_revenue": 2896.34,
+      "gross_revenue": 1718.47,
+      "students": 8
+    },
+    {
+      "date": "2024-10-30",
+      "transactions": 5,
+      "gmv": 42908.82,
+      "erp_revenue": -510.78,
+      "edviron_revenue": 362.93,
+      "gross_revenue": -147.85,
+      "students": 5
+    },
+    {
+      "date": "2024-10-31",
+      "transactions": 6,
+      "gmv": 187685.3,
+      "erp_revenue": -2049.72,
+      "edviron_revenue": 1570.97,
+      "gross_revenue": -478.75,
+      "students": 5
+    },
+    {
+      "date": "2024-11-01",
+      "transactions": 7,
+      "gmv": 227637.25,
+      "erp_revenue": 3036.17,
+      "edviron_revenue": -742.12,
+      "gross_revenue": 2294.05,
+      "students": 7
+    },
+    {
+      "date": "2024-11-02",
+      "transactions": 7,
+      "gmv": 175049.27,
+      "erp_revenue": -695.29,
+      "edviron_revenue": 981.25,
+      "gross_revenue": 285.96,
+      "students": 7
+    },
+    {
+      "date": "2024-11-03",
+      "transactions": 11,
+      "gmv": 476058.42,
+      "erp_revenue": 4363.01,
+      "edviron_revenue": -553.07,
+      "gross_revenue": 3809.94,
+      "students": 11
+    },
+    {
+      "date": "2024-11-04",
+      "transactions": 6,
+      "gmv": 254209.83,
+      "erp_revenue": -1703.4,
+      "edviron_revenue": 3061.85,
+      "gross_revenue": 1358.45,
+      "students": 6
+    },
+    {
+      "date": "2024-11-05",
+      "transactions": 14,
+      "gmv": 582124.51,
+      "erp_revenue": 1910.96,
+      "edviron_revenue": 2202.5,
+      "gross_revenue": 4113.46,
+      "students": 13
+    },
+    {
+      "date": "2024-11-06",
+      "transactions": 9,
+      "gmv": 275447.1,
+      "erp_revenue": -847.06,
+      "edviron_revenue": 158.67,
+      "gross_revenue": -688.39,
+      "students": 8
+    },
+    {
+      "date": "2024-11-07",
+      "transactions": 4,
+      "gmv": 152746.19,
+      "erp_revenue": -1414.46,
+      "edviron_revenue": 729.99,
+      "gross_revenue": -684.47,
+      "students": 4
+    },
+    {
+      "date": "2024-11-08",
+      "transactions": 6,
+      "gmv": 216771.49,
+      "erp_revenue": -2076.15,
+      "edviron_revenue": 2249.41,
+      "gross_revenue": 173.26,
+      "students": 6
+    },
+    {
+      "date": "2024-11-09",
+      "transactions": 7,
+      "gmv": 150907.45,
+      "erp_revenue": 454.12,
+      "edviron_revenue": 1042.83,
+      "gross_revenue": 1496.95,
+      "students": 7
+    },
+    {
+      "date": "2024-11-10",
+      "transactions": 9,
+      "gmv": 448030.72,
+      "erp_revenue": 1985.34,
+      "edviron_revenue": 1244.43,
+      "gross_revenue": 3229.77,
+      "students": 9
+    },
+    {
+      "date": "2024-11-11",
+      "transactions": 5,
+      "gmv": 258631.47,
+      "erp_revenue": 4084.32,
+      "edviron_revenue": 265.93,
+      "gross_revenue": 4350.25,
+      "students": 4
+    },
+    {
+      "date": "2024-11-12",
+      "transactions": 7,
+      "gmv": 166180.59,
+      "erp_revenue": 1332.25,
+      "edviron_revenue": 81.4,
+      "gross_revenue": 1413.65,
+      "students": 7
+    },
+    {
+      "date": "2024-11-13",
+      "transactions": 10,
+      "gmv": 388190.68,
+      "erp_revenue": 239.76,
+      "edviron_revenue": 2220.64,
+      "gross_revenue": 2460.4,
+      "students": 10
+    },
+    {
+      "date": "2024-11-14",
+      "transactions": 9,
+      "gmv": 505014.2,
+      "erp_revenue": 4108.89,
+      "edviron_revenue": 158.1,
+      "gross_revenue": 4266.99,
+      "students": 9
+    },
+    {
+      "date": "2024-11-15",
+      "transactions": 6,
+      "gmv": 218175.54,
+      "erp_revenue": -216.3,
+      "edviron_revenue": 2174.6,
+      "gross_revenue": 1958.3,
+      "students": 6
+    },
+    {
+      "date": "2024-11-16",
+      "transactions": 3,
+      "gmv": 32986.44,
+      "erp_revenue": -393.03,
+      "edviron_revenue": 417.76,
+      "gross_revenue": 24.73,
+      "students": 3
+    },
+    {
+      "date": "2024-11-17",
+      "transactions": 9,
+      "gmv": 60185.04,
+      "erp_revenue": 395.87,
+      "edviron_revenue": 158.2,
+      "gross_revenue": 554.07,
+      "students": 8
+    },
+    {
+      "date": "2024-11-18",
+      "transactions": 8,
+      "gmv": 258707.39,
+      "erp_revenue": 538.33,
+      "edviron_revenue": 1230.31,
+      "gross_revenue": 1768.64,
+      "students": 8
+    },
+    {
+      "date": "2024-11-19",
+      "transactions": 6,
+      "gmv": 187301.44,
+      "erp_revenue": 2549.69,
+      "edviron_revenue": -126.08,
+      "gross_revenue": 2423.61,
+      "students": 6
+    },
+    {
+      "date": "2024-11-20",
+      "transactions": 4,
+      "gmv": 275932.51,
+      "erp_revenue": 4304.75,
+      "edviron_revenue": -950.98,
+      "gross_revenue": 3353.77,
+      "students": 4
+    },
+    {
+      "date": "2024-11-21",
+      "transactions": 9,
+      "gmv": 188665.33,
+      "erp_revenue": 457.93,
+      "edviron_revenue": -442.14,
+      "gross_revenue": 15.79,
+      "students": 9
+    },
+    {
+      "date": "2024-11-22",
+      "transactions": 6,
+      "gmv": 398533.06,
+      "erp_revenue": 1494.95,
+      "edviron_revenue": 1014.24,
+      "gross_revenue": 2509.19,
+      "students": 6
+    },
+    {
+      "date": "2024-11-23",
+      "transactions": 7,
+      "gmv": 309531.19,
+      "erp_revenue": -3292.79,
+      "edviron_revenue": 2278.83,
+      "gross_revenue": -1013.96,
+      "students": 7
+    },
+    {
+      "date": "2024-11-24",
+      "transactions": 12,
+      "gmv": 321719.07,
+      "erp_revenue": 411.71,
+      "edviron_revenue": 4028.48,
+      "gross_revenue": 4440.19,
+      "students": 12
+    },
+    {
+      "date": "2024-11-25",
+      "transactions": 4,
+      "gmv": 70490.58,
+      "erp_revenue": 295.6,
+      "edviron_revenue": 169.51,
+      "gross_revenue": 465.11,
+      "students": 4
+    },
+    {
+      "date": "2024-11-26",
+      "transactions": 7,
+      "gmv": 297908.82,
+      "erp_revenue": -948.33,
+      "edviron_revenue": 3554.42,
+      "gross_revenue": 2606.09,
+      "students": 7
+    },
+    {
+      "date": "2024-11-27",
+      "transactions": 12,
+      "gmv": 448557.18,
+      "erp_revenue": -944.27,
+      "edviron_revenue": 2865.3,
+      "gross_revenue": 1921.03,
+      "students": 12
+    },
+    {
+      "date": "2024-11-28",
+      "transactions": 7,
+      "gmv": 504304.9,
+      "erp_revenue": 2245.38,
+      "edviron_revenue": 1161.84,
+      "gross_revenue": 3407.22,
+      "students": 7
+    },
+    {
+      "date": "2024-11-29",
+      "transactions": 4,
+      "gmv": 218739.81,
+      "erp_revenue": -1126.62,
+      "edviron_revenue": 2844.9,
+      "gross_revenue": 1718.28,
+      "students": 4
+    },
+    {
+      "date": "2024-11-30",
+      "transactions": 7,
+      "gmv": 137253.63,
+      "erp_revenue": 363.59,
+      "edviron_revenue": 1252.87,
+      "gross_revenue": 1616.46,
+      "students": 7
+    },
+    {
+      "date": "2024-12-01",
+      "transactions": 7,
+      "gmv": 452698.18,
+      "erp_revenue": -2216.83,
+      "edviron_revenue": 1926.5,
+      "gross_revenue": -290.33,
+      "students": 7
+    },
+    {
+      "date": "2024-12-02",
+      "transactions": 4,
+      "gmv": 159715.92,
+      "erp_revenue": 1783.4,
+      "edviron_revenue": 1325.33,
+      "gross_revenue": 3108.73,
+      "students": 4
+    },
+    {
+      "date": "2024-12-03",
+      "transactions": 8,
+      "gmv": 336067.76,
+      "erp_revenue": 2820.13,
+      "edviron_revenue": -254.49,
+      "gross_revenue": 2565.64,
+      "students": 8
+    },
+    {
+      "date": "2024-12-04",
+      "transactions": 3,
+      "gmv": 137339.91,
+      "erp_revenue": -991.03,
+      "edviron_revenue": -40.25,
+      "gross_revenue": -1031.28,
+      "students": 2
+    },
+    {
+      "date": "2024-12-05",
+      "transactions": 5,
+      "gmv": 115921.66,
+      "erp_revenue": 1248.0,
+      "edviron_revenue": 319.07,
+      "gross_revenue": 1567.07,
+      "students": 5
+    },
+    {
+      "date": "2024-12-06",
+      "transactions": 7,
+      "gmv": 283553.5,
+      "erp_revenue": 2965.44,
+      "edviron_revenue": 559.91,
+      "gross_revenue": 3525.35,
+      "students": 7
+    },
+    {
+      "date": "2024-12-07",
+      "transactions": 4,
+      "gmv": 235070.31,
+      "erp_revenue": 2854.17,
+      "edviron_revenue": 473.19,
+      "gross_revenue": 3327.36,
+      "students": 4
+    },
+    {
+      "date": "2024-12-08",
+      "transactions": 14,
+      "gmv": 565564.19,
+      "erp_revenue": 1777.47,
+      "edviron_revenue": 3720.86,
+      "gross_revenue": 5498.33,
+      "students": 14
+    },
+    {
+      "date": "2024-12-09",
+      "transactions": 5,
+      "gmv": 214491.31,
+      "erp_revenue": 892.64,
+      "edviron_revenue": 1215.77,
+      "gross_revenue": 2108.41,
+      "students": 5
+    },
+    {
+      "date": "2024-12-10",
+      "transactions": 5,
+      "gmv": 243513.26,
+      "erp_revenue": 3029.54,
+      "edviron_revenue": 105.69,
+      "gross_revenue": 3135.23,
+      "students": 5
+    },
+    {
+      "date": "2024-12-11",
+      "transactions": 8,
+      "gmv": 342214.12,
+      "erp_revenue": 2947.76,
+      "edviron_revenue": 979.36,
+      "gross_revenue": 3927.12,
+      "students": 8
+    },
+    {
+      "date": "2024-12-12",
+      "transactions": 4,
+      "gmv": 196440.91,
+      "erp_revenue": -1953.19,
+      "edviron_revenue": 1049.4,
+      "gross_revenue": -903.79,
+      "students": 4
+    },
+    {
+      "date": "2024-12-13",
+      "transactions": 5,
+      "gmv": 208229.78,
+      "erp_revenue": 2469.5,
+      "edviron_revenue": 1645.99,
+      "gross_revenue": 4115.49,
+      "students": 5
+    },
+    {
+      "date": "2024-12-14",
+      "transactions": 10,
+      "gmv": 513693.58,
+      "erp_revenue": 1154.12,
+      "edviron_revenue": 3967.7,
+      "gross_revenue": 5121.82,
+      "students": 10
+    },
+    {
+      "date": "2024-12-15",
+      "transactions": 7,
+      "gmv": 108546.5,
+      "erp_revenue": 936.48,
+      "edviron_revenue": 700.42,
+      "gross_revenue": 1636.9,
+      "students": 7
+    },
+    {
+      "date": "2024-12-16",
+      "transactions": 8,
+      "gmv": 211121.47,
+      "erp_revenue": -2785.1,
+      "edviron_revenue": 2157.54,
+      "gross_revenue": -627.56,
+      "students": 8
+    },
+    {
+      "date": "2024-12-17",
+      "transactions": 5,
+      "gmv": 203585.27,
+      "erp_revenue": 266.22,
+      "edviron_revenue": 1003.33,
+      "gross_revenue": 1269.55,
+      "students": 5
+    },
+    {
+      "date": "2024-12-18",
+      "transactions": 3,
+      "gmv": 155387.14,
+      "erp_revenue": 546.51,
+      "edviron_revenue": 738.84,
+      "gross_revenue": 1285.35,
+      "students": 3
+    },
+    {
+      "date": "2024-12-19",
+      "transactions": 9,
+      "gmv": 143174.27,
+      "erp_revenue": -252.4,
+      "edviron_revenue": 355.65,
+      "gross_revenue": 103.25,
+      "students": 9
+    },
+    {
+      "date": "2024-12-20",
+      "transactions": 9,
+      "gmv": 304867.09,
+      "erp_revenue": 1087.26,
+      "edviron_revenue": 1752.85,
+      "gross_revenue": 2840.11,
+      "students": 9
+    },
+    {
+      "date": "2024-12-21",
+      "transactions": 9,
+      "gmv": 315388.52,
+      "erp_revenue": 3685.6,
+      "edviron_revenue": 1091.78,
+      "gross_revenue": 4777.38,
+      "students": 9
+    },
+    {
+      "date": "2024-12-22",
+      "transactions": 6,
+      "gmv": 207606.09,
+      "erp_revenue": -643.77,
+      "edviron_revenue": 579.15,
+      "gross_revenue": -64.62,
+      "students": 6
+    },
+    {
+      "date": "2024-12-23",
+      "transactions": 8,
+      "gmv": 221993.77,
+      "erp_revenue": 1010.03,
+      "edviron_revenue": -641.52,
+      "gross_revenue": 368.51,
+      "students": 8
+    },
+    {
+      "date": "2024-12-24",
+      "transactions": 6,
+      "gmv": 314124.85,
+      "erp_revenue": 2337.24,
+      "edviron_revenue": -573.42,
+      "gross_revenue": 1763.82,
+      "students": 6
+    },
+    {
+      "date": "2024-12-25",
+      "transactions": 7,
+      "gmv": 85357.6,
+      "erp_revenue": -206.37,
+      "edviron_revenue": 19.59,
+      "gross_revenue": -186.78,
+      "students": 7
+    },
+    {
+      "date": "2024-12-26",
+      "transactions": 11,
+      "gmv": 206202.25,
+      "erp_revenue": 2663.82,
+      "edviron_revenue": 806.09,
+      "gross_revenue": 3469.91,
+      "students": 11
+    },
+    {
+      "date": "2024-12-27",
+      "transactions": 7,
+      "gmv": 218335.42,
+      "erp_revenue": -916.05,
+      "edviron_revenue": 676.26,
+      "gross_revenue": -239.79,
+      "students": 7
+    },
+    {
+      "date": "2024-12-28",
+      "transactions": 6,
+      "gmv": 155054.64,
+      "erp_revenue": 938.1,
+      "edviron_revenue": 188.96,
+      "gross_revenue": 1127.06,
+      "students": 6
+    },
+    {
+      "date": "2024-12-29",
+      "transactions": 4,
+      "gmv": 217028.6,
+      "erp_revenue": 1324.63,
+      "edviron_revenue": -346.53,
+      "gross_revenue": 978.1,
+      "students": 4
+    },
+    {
+      "date": "2024-12-30",
+      "transactions": 8,
+      "gmv": 294977.48,
+      "erp_revenue": -501.76,
+      "edviron_revenue": 1009.64,
+      "gross_revenue": 507.88,
+      "students": 8
+    },
+    {
+      "date": "2024-12-31",
+      "transactions": 2,
+      "gmv": 180731.2,
+      "erp_revenue": -1556.38,
+      "edviron_revenue": 2338.03,
+      "gross_revenue": 781.65,
+      "students": 2
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2024-07",
+      "transactions": 218,
+      "gmv": 7372765.35,
+      "erp_revenue": 17492.81,
+      "edviron_revenue": 22038.34,
+      "gross_revenue": 39531.15,
+      "students": 148
+    },
+    {
+      "month": "2024-08",
+      "transactions": 239,
+      "gmv": 8021886.44,
+      "erp_revenue": 35468.72,
+      "edviron_revenue": 35364.95,
+      "gross_revenue": 70833.67,
+      "students": 163
+    },
+    {
+      "month": "2024-09",
+      "transactions": 223,
+      "gmv": 7036635.45,
+      "erp_revenue": 5243.04,
+      "edviron_revenue": 28711.72,
+      "gross_revenue": 33954.76,
+      "students": 153
+    },
+    {
+      "month": "2024-10",
+      "transactions": 228,
+      "gmv": 8602037.96,
+      "erp_revenue": 23243.6,
+      "edviron_revenue": 32948.99,
+      "gross_revenue": 56192.59,
+      "students": 150
+    },
+    {
+      "month": "2024-11",
+      "transactions": 222,
+      "gmv": 8205991.1,
+      "erp_revenue": 20914.92,
+      "edviron_revenue": 34733.87,
+      "gross_revenue": 55648.79,
+      "students": 150
+    },
+    {
+      "month": "2024-12",
+      "transactions": 204,
+      "gmv": 7547996.55,
+      "erp_revenue": 26715.18,
+      "edviron_revenue": 28850.69,
+      "gross_revenue": 55565.87,
+      "students": 143
+    }
+  ],
+  "erp_partners": [
+    {
+      "name": "AcadFlow",
+      "transactions": 141,
+      "gmv": 5311396.82,
+      "erp_revenue": 10383.16,
+      "edviron_revenue": 18242.27,
+      "take_rate": 1.85,
+      "schools": 20
+    },
+    {
+      "name": "CampusEdge",
+      "transactions": 139,
+      "gmv": 5146319.87,
+      "erp_revenue": 26823.91,
+      "edviron_revenue": 6177.33,
+      "take_rate": 1.6,
+      "schools": 20
+    },
+    {
+      "name": "ClassMaster",
+      "transactions": 134,
+      "gmv": 4609923.8,
+      "erp_revenue": 14204.09,
+      "edviron_revenue": 19132.86,
+      "take_rate": 2.2,
+      "schools": 20
+    },
+    {
+      "name": "ERP360",
+      "transactions": 123,
+      "gmv": 3231802.33,
+      "erp_revenue": 9454.16,
+      "edviron_revenue": 12448.1,
+      "take_rate": 1.66,
+      "schools": 20
+    },
+    {
+      "name": "EduConnect",
+      "transactions": 139,
+      "gmv": 5744389.11,
+      "erp_revenue": 16617.1,
+      "edviron_revenue": 30898.55,
+      "take_rate": 1.83,
+      "schools": 20
+    },
+    {
+      "name": "EduWare",
+      "transactions": 154,
+      "gmv": 5653903.64,
+      "erp_revenue": 21167.16,
+      "edviron_revenue": 16862.85,
+      "take_rate": 2.14,
+      "schools": 20
+    },
+    {
+      "name": "LearnTrack",
+      "transactions": 134,
+      "gmv": 5035811.71,
+      "erp_revenue": 8529.73,
+      "edviron_revenue": 19114.31,
+      "take_rate": 2.14,
+      "schools": 20
+    },
+    {
+      "name": "SchoolPad",
+      "transactions": 138,
+      "gmv": 4982563.25,
+      "erp_revenue": 3445.08,
+      "edviron_revenue": 25423.47,
+      "take_rate": 1.72,
+      "schools": 20
+    },
+    {
+      "name": "SchoolVerse",
+      "transactions": 130,
+      "gmv": 4048817.14,
+      "erp_revenue": 12539.68,
+      "edviron_revenue": 13924.84,
+      "take_rate": 1.9,
+      "schools": 20
+    },
+    {
+      "name": "SmartCampus",
+      "transactions": 114,
+      "gmv": 3539739.25,
+      "erp_revenue": 4413.4,
+      "edviron_revenue": 22167.0,
+      "take_rate": 1.6,
+      "schools": 20
+    }
+  ],
+  "gateways": [
+    {
+      "name": "Cashfree",
+      "transactions": 361,
+      "gmv": 13323697.19,
+      "success": 244,
+      "failed": 59,
+      "pending": 58,
+      "success_rate": 67.6,
+      "edviron_revenue": 34831.26,
+      "erp_revenue": 12755.72
+    },
+    {
+      "name": "Razorpay",
+      "transactions": 339,
+      "gmv": 11138051.21,
+      "success": 227,
+      "failed": 61,
+      "pending": 51,
+      "success_rate": 67.0,
+      "edviron_revenue": 25781.18,
+      "erp_revenue": 24419.91
+    },
+    {
+      "name": "Easebuzz",
+      "transactions": 329,
+      "gmv": 11061125.32,
+      "success": 233,
+      "failed": 47,
+      "pending": 49,
+      "success_rate": 70.8,
+      "edviron_revenue": 30515.98,
+      "erp_revenue": 21789.15
+    },
+    {
+      "name": "Paytm",
+      "transactions": 319,
+      "gmv": 10904405.51,
+      "success": 216,
+      "failed": 57,
+      "pending": 46,
+      "success_rate": 67.7,
+      "edviron_revenue": 24768.05,
+      "erp_revenue": 19741.38
+    },
+    {
+      "name": "PayU",
+      "transactions": 303,
+      "gmv": 10863212.24,
+      "success": 202,
+      "failed": 44,
+      "pending": 57,
+      "success_rate": 66.7,
+      "edviron_revenue": 37047.01,
+      "erp_revenue": 23706.57
+    },
+    {
+      "name": "CCAvenue",
+      "transactions": 321,
+      "gmv": 10823826.86,
+      "success": 224,
+      "failed": 53,
+      "pending": 44,
+      "success_rate": 69.8,
+      "edviron_revenue": 31448.1,
+      "erp_revenue": 25164.74
+    }
+  ],
+  "payment_methods": [
+    {
+      "name": "UPI",
+      "transactions": 695,
+      "gmv": 22302053.3,
+      "success": 470,
+      "failed": 116,
+      "success_rate": 67.6,
+      "share": 35.2
+    },
+    {
+      "name": "Debit Card",
+      "transactions": 450,
+      "gmv": 15663985.49,
+      "success": 304,
+      "failed": 72,
+      "success_rate": 67.6,
+      "share": 22.8
+    },
+    {
+      "name": "Credit Card",
+      "transactions": 316,
+      "gmv": 11355459.55,
+      "success": 217,
+      "failed": 47,
+      "success_rate": 68.7,
+      "share": 16.0
+    },
+    {
+      "name": "Wallet",
+      "transactions": 181,
+      "gmv": 6955549.82,
+      "success": 125,
+      "failed": 30,
+      "success_rate": 69.1,
+      "share": 9.2
+    },
+    {
+      "name": "EMI",
+      "transactions": 167,
+      "gmv": 6540237.03,
+      "success": 118,
+      "failed": 30,
+      "success_rate": 70.7,
+      "share": 8.5
+    },
+    {
+      "name": "Net Banking",
+      "transactions": 163,
+      "gmv": 5297033.14,
+      "success": 112,
+      "failed": 26,
+      "success_rate": 68.7,
+      "share": 8.3
+    }
+  ],
+  "student_frequency": [
+    {
+      "payments": 1,
+      "students": 26
+    },
+    {
+      "payments": 2,
+      "students": 39
+    },
+    {
+      "payments": 3,
+      "students": 57
+    },
+    {
+      "payments": 4,
+      "students": 45
+    },
+    {
+      "payments": 5,
+      "students": 44
+    },
+    {
+      "payments": 6,
+      "students": 29
+    },
+    {
+      "payments": 7,
+      "students": 19
+    },
+    {
+      "payments": 8,
+      "students": 10
+    },
+    {
+      "payments": 9,
+      "students": 7
+    },
+    {
+      "payments": 10,
+      "students": 5
+    },
+    {
+      "payments": 11,
+      "students": 2
+    },
+    {
+      "payments": 12,
+      "students": 3
+    },
+    {
+      "payments": 13,
+      "students": 3
+    },
+    {
+      "payments": 14,
+      "students": 1
+    },
+    {
+      "payments": 15,
+      "students": 1
+    },
+    {
+      "payments": 16,
+      "students": 1
+    },
+    {
+      "payments": 29,
+      "students": 1
+    }
+  ],
+  "status_breakdown": {
+    "SUCCESS": 1346,
+    "FAILED": 321,
+    "PENDING": 305
+  }
+}
